@@ -7,8 +7,7 @@ from PIL import Image
 # Set the page configuration
 st.set_page_config(
     layout="wide",
-    page_title='Unit Economics',
-    page_icon=img
+    page_title='Unit Economics'
 )
 
 def about_us():
