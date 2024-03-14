@@ -12,9 +12,6 @@ st.set_page_config(
     page_title='Cost Comparison'
 )
 
-# Add your logo to the sidebar
-add_logo("cg_image.png")
-
 # openai
 GPT_35_TURBO_PROMPT_COST = 0.0015/1000 
 GPT_35_TURBO_COMPLETION_COST = 0.002/1000
