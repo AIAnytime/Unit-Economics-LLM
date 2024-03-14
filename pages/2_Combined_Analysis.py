@@ -13,8 +13,6 @@ st.set_page_config(
     page_title='Combined Analysis'
 )
 
-# Add your logo to the sidebar
-add_logo("cg_image.png")
 
 # data = {
 #     "100 Users": {
