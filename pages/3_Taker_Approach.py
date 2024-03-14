@@ -33,9 +33,6 @@ st.set_page_config(
     page_title='Taker Approach'
 )
 
-# Add your logo to the sidebar
-add_logo("cg_image.png")
-
 
 
 def num_tokens_from_string(string: str, encoding_name: str) -> int:
